@@ -2,141 +2,80 @@
 <html lang="es">
 <head>
     <meta charset="UTF-8">
-    <title>Registro de Usuario - Final</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registro de Usuario</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
 </head>
-<body bgcolor="#FFFFFF" style="font-family: Arial, sans-serif; margin: 0; padding: 0; color: #333;">
+<body>
 
-    <table width="100%" border="0" cellpadding="0" cellspacing="0">
-        
-        <tr>
-            <td background="assets/atencionusuario.jpg" width="100%" height="400" valign="center" align="left" style="background-size: cover; background-position: center;">
+    <div class="form-container">
+        <header class="form-header">
+            <div class="overlay-text">
+                <h1>Registro de Usuario</h1>
+                <p>En esta página el usuario se registra para crear su perfil en la red social. Recuerda que solo se puede utilizar HTML y CSS.</p>
+            </div>
+        </header>
+
+        <main class="form-body">
+            <form>
+                <div class="form-group">
+                    <label>Nombre Completo: <span class="required">*</span></label>
+                    <div class="input-row">
+                        <div class="field">
+                            <input type="text" id="nombre">
+                            <span class="sub-label">Nombre</span>
+                        </div>
+                        <div class="field">
+                            <input type="text" id="apellido">
+                            <span class="sub-label">Apellido</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label>Fecha de Nacimiento: <span class="required">*</span></label>
+                    <div class="select-row">
+                        <select><option>Día</option></select>
+                        <select><option>Mes</option></select>
+                        <select><option>Año</option></select>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label>Número de Teléfono: <span class="required">*</span></label>
+                    <input type="text" class="full-width" placeholder="(xxx) zzx-xxxx">
+                    <span class="sub-label">Use el formato dado</span>
+                </div>
+
+                <div class="form-group">
+                    <label>Correo Electrónico: <span class="required">*</span></label>
+                    <input type="email" class="full-width" placeholder="ejemplo: correo@mail.com">
+                    <span class="sub-label">ejemplo@mail.com</span>
+                </div>
+
+                <div class="form-group">
+                    <label>¿Cuáles son tus intereses? <span class="required">*</span></label>
+                    <div class="checkbox-grid">
+                        <label><input type="checkbox"> Informática</label>
+                        <label><input type="checkbox"> Música</label>
+                        <label><input type="checkbox"> Arte Gráfico</label>
+                        <label><input type="checkbox"> Televisión</label>
+                    </div>
+                </div>
+
+                <section class="experience-section">
+                    <h2>Trabajo y Experiencia</h2>
+                    <div class="form-group">
+                        <label>Describe Tu Experiencia Laboral:</label>
+                        <textarea rows="6"></textarea>
+                    </div>
+                </section>
                 
-                <table width="500" border="0" cellpadding="0" cellspacing="0" style="margin-left: 60px;">
-                    <tr>
-                        <td bgcolor="#000000" style="background: rgba(0, 0, 0, 0.5); padding: 35px; border-radius: 4px;">
-                            <font color="#FFFFFF" size="6" face="Arial Black">
-                                Registro de Usuario
-                            </font>
-                            <br><br>
-                            <font color="#FFFFFF" size="3">
-                                En esta página el usuario se registra para crear su perfil en la red social. Recuerda ingresar todos tus datos.
-                            </font>
-                        </td>
-                    </tr>
-                </table>
-
-            </td>
-        </tr>
-
-        <tr><td height="50"></td></tr>
-
-        <tr>
-            <td align="center">
-                
-                <table width="750" border="0" cellpadding="12" cellspacing="0">
-                    
-                    <tr>
-                        <td width="220" align="right" valign="top">
-                            <strong>Nombre Completo:</strong> <font color="red">*</font>
-                        </td>
-                        <td>
-                            <table border="0" cellpadding="0" cellspacing="0">
-                                <tr>
-                                    <td>
-                                        <input type="text" style="width: 200px; padding: 5px; border: 1px solid #aaa;"><br>
-                                        <font size="1" color="#666">Nombre</font>
-                                    </td>
-                                    <td width="15"></td>
-                                    <td>
-                                        <input type="text" style="width: 200px; padding: 5px; border: 1px solid #aaa;"><br>
-                                        <font size="1" color="#666">Apellido</font>
-                                    </td>
-                                </tr>
-                            </table>
-                        </td>
-                    </tr>
-
-                    <tr>
-                        <td align="right"><strong>Fecha De Nacimiento:</strong> <font color="red">*</font></td>
-                        <td>
-                            <select style="padding: 4px;"><option>Please select a day</option></select>
-                            <select style="padding: 4px;"><option>Please select a month</option></select>
-                            <br>
-                            <select style="padding: 4px; margin-top: 5px;"><option>Please select a year</option></select>
-                            <br><font size="1" color="#666">Year</font>
-                        </td>
-                    </tr>
-
-                    <tr>
-                        <td align="right"><strong>Número De Teléfono:</strong> <font color="red">*</font></td>
-                        <td>
-                            <input type="text" value="(xxx) zzx-xxxx" style="width: 180px; padding: 5px; border: 1px solid #aaa;"><br>
-                            <font size="1" color="#666">Use al formato dado</font>
-                        </td>
-                    </tr>
-
-                    <tr>
-                        <td align="right"><strong>Correo Electrónico:</strong> <font color="red">*</font></td>
-                        <td>
-                            <input type="text" placeholder="ejemplo: correo@mail.com" style="width: 430px; padding: 5px; border: 1px solid #aaa;"><br>
-                            <font size="1" color="#666">ejemplo@mail.com</font>
-                        </td>
-                    </tr>
-
-                    <tr>
-                        <td align="right" valign="top"><strong>¿Cuáles son tus intereses?</strong> <font color="red">*</font></td>
-                        <td>
-                            <table border="0" cellpadding="2" cellspacing="0">
-                                <tr>
-                                    <td><input type="checkbox"> Informática</td>
-                                    <td width="50"></td>
-                                    <td><input type="checkbox"> Música</td>
-                                </tr>
-                                <tr>
-                                    <td><input type="checkbox"> Arte Gráfico</td>
-                                    <td></td>
-                                    <td><input type="checkbox"> Televisión</td>
-                                </tr>
-                            </table>
-                        </td>
-                    </tr>
-
-                    <tr>
-                        <td align="right"><strong>Otros:</strong></td>
-                        <td>
-                            <input type="text" style="width: 430px; padding: 5px; border: 1px solid #aaa;"><br>
-                            <font size="1" color="#666">Agrega otros Intereses</font>
-                        </td>
-                    </tr>
-
-                    <tr>
-                        <td colspan="2" style="padding-top: 40px;">
-                            <table width="100%" border="0" cellpadding="15" cellspacing="0" bgcolor="#EEEEEE">
-                                <tr>
-                                    <td>
-                                        <font size="5" color="#333333" face="Arial Black">
-                                            Trabajo y Experiencia
-                                        </font>
-                                    </td>
-                                </tr>
-                            </table>
-                        </td>
-                    </tr>
-
-                    <tr>
-                        <td align="right" valign="top" style="padding-top: 30px;">
-                            <strong>Describe Tu Experiencia Laboral:</strong>
-                        </td>
-                        <td style="padding-top: 30px;">
-                            <textarea rows="8" style="width: 95%; padding: 10px; border: 1px solid #aaa; font-family: Arial;"></textarea>
-                        </td>
-                    </tr>
-
-                </table>
-                
-            </td>
-        </tr>
-    </table>
+                <button type="submit" class="submit-btn">Registrarse</button>
+            </form>
+        </main>
+    </div>
 
 </body>
 </html>

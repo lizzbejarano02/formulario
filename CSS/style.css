@@ -22,7 +22,7 @@ body {
 
 /* Cabecera con Imagen */
 .form-header {
-    background-image: url('assets/atencionusuario.jpg'); /* Asegúrate que el nombre sea exacto */
+    background-image: url('../assets/atencionusuario.jpg'); /* Asegúrate que el nombre sea exacto */
     background-size: cover;
     background-position: center;
     height: 350px;
